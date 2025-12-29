@@ -4,7 +4,7 @@
 - 💞️ I’m looking to collaborate on Apps
 - 📫 How to reach me devdatta1429@gmail.com
 - 😄 Pronouns: He/Him
-
+![](https://leetcard.jacoblin.cool/devdatta1429?ext=heatmap)
 
 <!---
 devdatta1429/devdatta1429 is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
