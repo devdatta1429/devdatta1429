@@ -4,27 +4,27 @@
 
 <p align="center"><a href="https://www.linkedin.com/in/devdatta29/"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-1-dark.svg"><img src="profile/cards/link-1-light.svg" alt="LinkedIn: devdatta29" width="23%"></picture></a>
 <a href="mailto:devdatta1429@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-2-dark.svg"><img src="profile/cards/link-2-light.svg" alt="Email: devdatta1429@gmail.com" width="23%"></picture></a>
-<a href="https://github.com/devdatta1429/Portfolio"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-3-dark.svg"><img src="profile/cards/link-3-light.svg" alt="Portfolio: devdatta1429" width="23%"></picture></a>
-<a href="https://www.instagram.com/devdatta1429/"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-4-dark.svg"><img src="profile/cards/link-4-light.svg" alt="Instagram: @devdatta1429" width="23%"></picture></a></p>
+<a href="https://devdatta1429.github.io/Portfolio/"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-3-dark.svg"><img src="profile/cards/link-3-light.svg" alt="Portfolio: devdatta1429.github.io" width="23%"></picture></a>
+<a href="https://www.instagram.com/devdatta_29/"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-4-dark.svg"><img src="profile/cards/link-4-light.svg" alt="Instagram: @devdatta_29" width="23%"></picture></a></p>
 
 <p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stack-dark.svg"><img src="profile/cards/stack-light.svg" alt="Tech stack: Python, SQL, NumPy, Pandas, Spark, Databricks, AWS, Power BI, Airflow, dbt, Linux, Git, HTML, CSS, JS, Flutter, Firebase, C++" width="100%"></picture></p>
 
-<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg"><img src="profile/cards/stats-light.svg" alt="GitHub stats: 953 commits, 0 pull requests, 0 issues, 2 stars, 21 repositories" width="49%"></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/languages-dark.svg"><img src="profile/cards/languages-light.svg" alt="Most used languages" width="49%"></picture></p>
-
-<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg"><img src="profile/cards/streak-light.svg" alt="Contribution graph and streaks" width="100%"></picture></p>
-
 <table>
 <tr>
-<td width="60%" valign="middle" align="center">
-<img src="https://leetcard.jacoblin.cool/devdatta1429?ext=heatmap" alt="LeetCode Stats" width="100%" height="372">
-</td>
 <td width="40%" valign="middle" align="center">
 <a href="https://github.com/devdatta1429/Walmart"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/projects-1-dark.svg"><img src="profile/cards/projects-1-light.svg" alt="Walmart: End-to-end retail data engineering pipeline built with Python, dbt, and Neon Postgres. (Go to repo)" width="100%"></picture></a><br>
 <a href="https://github.com/devdatta1429/youtube-data-piepline"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/projects-2-dark.svg"><img src="profile/cards/projects-2-light.svg" alt="youtube-data-piepline: YouTube AWS analysis medallion architecture with Lambda, Glue, and Step Functions. (Go to repo)" width="100%"></picture></a>
 </td>
+<td width="60%" valign="middle" align="center">
+<img src="https://leetcard.jacoblin.cool/devdatta1429?ext=heatmap" alt="LeetCode Stats" width="100%" height="372">
+</td>
 </tr>
 </table>
+
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg"><img src="profile/cards/streak-light.svg" alt="Contribution graph and streaks" width="100%"></picture></p>
+
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg"><img src="profile/cards/stats-light.svg" alt="GitHub stats: 953 commits, 0 pull requests, 0 issues, 2 stars, 21 repositories" width="49%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/languages-dark.svg"><img src="profile/cards/languages-light.svg" alt="Most used languages" width="49%"></picture></p>
 
 <p align="center"><a href="https://github.com/devdatta1429?tab=repositories"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/explore-dark.svg"><img src="profile/cards/explore-light.svg" alt="Explore other repos" width="100%"></picture></a></p>
 
