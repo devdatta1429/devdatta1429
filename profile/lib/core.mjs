@@ -98,6 +98,10 @@ const LINE_ICONS = {
   github: '<circle cx="12" cy="12" r="9"/><path d="M9 20v-3a3 3 0 0 1 1-2c-3 0-5-1.5-5-4.5 0-1 .5-2 1-2.5-.3-1 0-2 .3-2.5 1 0 2 .5 3 1.2a9 9 0 0 1 5.4 0c1-.7 2-1.2 3-1.2.3.5.6 1.500.3 2.500.5.5 1 1.500 1 2.500 0 3-2 4.500-5 4.500a3 3 0 0 1 1 2v3"/>',
   globe: '<circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/>',
   instagram: '<rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1"/>',
+  sql: '<ellipse cx="12" cy="6" rx="8" ry="3"/><path d="M4 6v6c0 1.7 3.6 3 8 3s8-1.3 8-3V6M4 12v6c0 1.7 3.6 3 8 3s8-1.3 8-3v-6"/>',
+  aws: '<path d="M6.5 16.5a4.5 4.5 0 0 1-.4-8.9A5.5 5.5 0 0 1 16.8 6a4 4 0 0 1 .7 7.9"/><path d="M5 18.5c4.5 2.5 9.5 2.5 14 0m-2-2 2.5 1.8-1 2.7"/>',
+  powerbi: '<rect x="4" y="13" width="4" height="7" rx="1"/><rect x="10" y="9" width="4" height="11" rx="1"/><rect x="16" y="4" width="4" height="16" rx="1"/>',
+  dbt: '<path d="M12 3 20 8v8l-8 5-8-5V8l8-5zm0 0v18m8-13-8 5-8-5"/>',
   code: '<path d="m8 8-4 4 4 4M16 8l4 4-4 4M13.500 6l-3 12"/>'
 };
 /** Returns SVG markup for an icon placed at (x,y) with the given size. */

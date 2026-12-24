@@ -81,7 +81,11 @@ export async function about({ config }, theme) {
 // ---------------------------------------------------------------- stack
 export async function stack({ config }, theme) {
   const tools = config.stack;
-  const per = 8, tile = 136, gap = 16, x0 = 40, y0 = 78;
+  const per = tools.length === 18 ? 9 : 8;
+  const gap = per === 9 ? 15 : 16;
+  const tile = Math.floor((1200 - (per - 1) * gap) / per);
+  const x0 = 40, y0 = 78;
+  const iconSz = per === 9 ? 44 : 50;
   const rowsN = Math.ceil(tools.length / per);
   const c = new Card({ w: 1280, h: y0 + rowsN * tile + (rowsN - 1) * gap + 40, theme, T: 12, label: `Tech stack: ${tools.map((t) => t.name).join(', ')}` });
   c.title(`~/stack  (${tools.length} tools)`);
@@ -92,8 +96,8 @@ export async function stack({ config }, theme) {
     const g =
       `<g class="${c.a('flip', 0.35 + i * 0.13)}">` +
       `<rect class="l0 bd" x="${x}" y="${y}" width="${tile}" height="${tile}" rx="12" stroke-width="1"/>` +
-      iconMarkup(tool.icon, x + tile / 2 - 25, y + 24, 50, { color }) +
-      c.text(x + tile / 2, y + 108, tool.name, { size: 16, weight: 700, anchor: 'middle', push: false }) +
+      iconMarkup(tool.icon, x + tile / 2 - iconSz / 2, y + 20, iconSz, { color }) +
+      c.text(x + tile / 2, y + tile - 24, tool.name, { size: per === 9 ? 14 : 16, weight: 700, anchor: 'middle', push: false }) +
       `</g>`;
     c.add(g);
   });

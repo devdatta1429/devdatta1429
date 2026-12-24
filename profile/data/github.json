@@ -2387,6 +2387,16 @@
         "size": 5000
       }
     ],
+    "youtube-data-piepline": [
+      {
+        "name": "Python",
+        "size": 65000
+      },
+      {
+        "name": "SQL",
+        "size": 15000
+      }
+    ],
     "Walmart": [
       {
         "name": "Python",
