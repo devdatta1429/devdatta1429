@@ -9,7 +9,7 @@ const sha7 = (s) => createHash('sha1').update(s).digest('hex').slice(0, 7);
 // ---------------------------------------------------------------- header
 export async function header({ config }, theme) {
   const subtitle = `${config.role}, ${config.location}`;
-  const c = new Card({ w: 1280, h: 248, theme, T: 12, label: `${config.name}: ${subtitle}` });
+  const c = new Card({ w: 1280, h: 196, theme, T: 12, label: `${config.name}: ${subtitle}` });
 
   // Subtle GitHub contribution-style accent squares in corners
   [1, 2, 3, 4].forEach((lv, i) => c.add(c.square(40 + i * 18, 28, 12, `l${lv}`, { delay: 0.1 + i * 0.06, rx: 3 })));
@@ -17,29 +17,8 @@ export async function header({ config }, theme) {
   [4, 3, 2, 1].forEach((lv, i) => c.add(c.square(1240 - 66 + i * 18, 28, 12, `l${lv}`, { delay: 0.1 + i * 0.06, rx: 3 })));
 
   // Name + Role & Location
-  c.text(640, 102, config.name, { size: 46, weight: 700, anchor: 'middle', delay: 0.2, kind: 'slide' });
-  c.text(640, 142, subtitle, { size: 20, cls: 'mu', anchor: 'middle', delay: 0.35, kind: 'slide' });
-
-  // Social / Contact pills: LinkedIn, Email, Portfolio, Instagram
-  const links = config.links.slice(0, 4);
-  const pillH = 40, gap = 16, padX = 16, iconSz = 18;
-  const widths = links.map((l) => padX * 2 + iconSz + 10 + textWidth(l.label, 15));
-  const totalW = widths.reduce((a, b) => a + b, 0) + gap * (links.length - 1);
-  let px = (1280 - totalW) / 2;
-  const py = 174;
-  links.forEach((l, i) => {
-    const pw = widths[i];
-    const brand = iconBrand(l.icon);
-    const color = brand && contrast(brand, theme.levels[0]) >= 2.4 ? brand : theme.levels[4];
-    c.add(
-      `<g class="${c.a('pop', 0.5 + i * 0.08)}">` +
-        `<rect class="l0 bd" x="${r1(px)}" y="${py}" width="${r1(pw)}" height="${pillH}" rx="10" stroke-width="1"/>` +
-        iconMarkup(l.icon, px + padX, py + (pillH - iconSz) / 2, iconSz, { color }) +
-        c.text(px + padX + iconSz + 10, py + 25, l.label, { size: 15, weight: 700, push: false }) +
-        `</g>`
-    );
-    px += pw + gap;
-  });
+  c.text(640, 108, config.name, { size: 46, weight: 700, anchor: 'middle', delay: 0.2, kind: 'slide' });
+  c.text(640, 150, subtitle, { size: 20, cls: 'mu', anchor: 'middle', delay: 0.35, kind: 'slide' });
   return c.toString();
 }
 
