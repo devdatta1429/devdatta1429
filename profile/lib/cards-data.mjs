@@ -204,9 +204,49 @@ export async function reach({ data, config }, theme) {
   return c.toString();
 }
 
-/** Left/right half of the projects container; each half links to its own repo. */
-export async function projectsHalf(ctx, theme, i) {
-  const svg = await projects(ctx, theme);
-  const m = /width="1280" height="(\d+)" viewBox="0 0 1280 \d+"/.exec(svg);
-  return svg.replace(m[0], `width="640" height="${m[1]}" viewBox="${i * 640} 0 640 ${m[1]}"`);
+/** Individual stacked project card (index 0 includes the section title; index 1+ has no extra top row). */
+export async function projectsHalf({ config, data }, theme, i) {
+  const p = config.projects[i];
+  const hasTitle = i === 0;
+  const w = 640, bw = 590, x = 25, bh = 248;
+  const by = hasTitle ? 90 : 22;
+  const h = by + bh + 22;
+  const c = new Card({ w, h, theme, T: 10, label: `${p.name}: ${p.description}` });
+  if (hasTitle) {
+    [2, 3, 4].forEach((lv, k) => c.add(c.square(25 + k * 18, 40, 14, `l${lv}`, { delay: k * 0.08, rx: 3.5 })));
+    c.text(91, 54, config.projectsTitle, { size: 28, weight: 700, delay: 0.25, kind: 'slide' });
+  }
+  const d0 = 0.35;
+  c.add(`<g class="${c.a('pop', d0)}"><rect class="l0 bd" x="${x}" y="${by}" width="${bw}" height="${bh}" rx="12"/></g>`);
+  c.text(x + 28, by + 46, p.name, { size: 22, weight: 700, delay: d0 + 0.1, kind: 'slide' });
+  wrapText(p.description, Math.floor((bw - 56) / 9.6), 2).forEach((line, k) =>
+    c.text(x + 28, by + 80 + k * 24, line, { size: 16, cls: 'mu', delay: d0 + 0.2 + k * 0.1, kind: 'slide' })
+  );
+  const langs = projectLangs(p, data), barX = x + 28, barW = bw - 56, barY = by + 124;
+  let cx = barX;
+  langs.forEach((l, k) => {
+    const lw = Math.max(6, (l.pct / 100) * barW);
+    const col = l.color ?? LANG_COLORS[l.name] ?? theme.levels[3];
+    c.add(`<g class="${c.a('pop', d0 + 0.4 + k * 0.1)}"><rect x="${r1(cx)}" y="${barY}" width="${r1(Math.max(2, lw - 3))}" height="10" rx="3" fill="${col}"/></g>`);
+    l.col = col;
+    cx += lw;
+  });
+  let lx = barX;
+  langs.forEach((l, k) => {
+    const label = `${l.name} ${l.pct < 10 ? l.pct.toFixed(1) : Math.round(l.pct)}%`;
+    c.add(c.square(lx, barY + 28, 11, 'l3', { rx: 3, delay: d0 + 0.6 + k * 0.08, extra: ` fill="${l.col}"` }).replace('class="l3 ', 'class="'));
+    c.text(lx + 17, barY + 38, label, { size: 14, weight: 700, delay: d0 + 0.65 + k * 0.08, kind: 'slide' });
+    lx += 17 + textWidth(label, 14) + 22;
+  });
+  {
+    const label = 'Go to repo', fz = 14, bwid = textWidth(label, fz) + 62, bhei = 32, bx = x + 28, byy = by + bh - 28 - bhei;
+    const ac = theme.levels[3], tc = theme.levels[4];
+    c.add(`<g class="${c.a('pop', d0 + 0.9)}"><rect x="${bx}" y="${byy}" width="${r1(bwid)}" height="${bhei}" rx="9" fill="${ac}" fill-opacity="${theme.name === 'light' ? 0.12 : 0.16}" stroke="${ac}" stroke-opacity=".75" stroke-width="1.3"/></g>`);
+    c.text(bx + 16, byy + 21, label, { size: fz, weight: 700, delay: d0 + 0.95, kind: 'slide', fill: tc });
+    ['..#..', '...#.', '#####', '...#.', '..#..'].forEach((row, r) =>
+      [...row].forEach((v, k) => v === '#' && c.add(c.square(bx + bwid - 32 + k * 3.6, byy + 8 + r * 3.6, 3, 'l3', { rx: 0.8, delay: d0 + 1.0 + (r + k) * 0.03, extra: ` fill="${ac}"` }).replace('class="l3 ', 'class="')))
+    );
+  }
+  [2, 3, 4].forEach((lv, k) => c.add(c.square(x + bw - 90 + k * 22, by + 24, 16, `l${lv}`, { rx: 4, delay: d0 + 0.2 + k * 0.1 })));
+  return c.toString();
 }

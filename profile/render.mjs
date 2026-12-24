@@ -74,7 +74,7 @@ const md = [
   `<p align="center">${pic('stack', '100%')}</p>`,
   `<p align="center">${pic('stats', '49%')}\n${pic('languages', '49%')}</p>`,
   `<p align="center">${pic('streak', '100%')}</p>`,
-  `<table>\n<tr>\n<td width="50%" valign="top" align="center">\n<img src="https://leetcard.jacoblin.cool/devdatta1429?ext=heatmap" alt="LeetCode Stats" width="100%">\n</td>\n<td width="50%" valign="top" align="center">\n${config.projects.slice(0, 2).map((p, i) => pic(`projects-${i + 1}`, '100%', p.url)).join('<br>\n')}\n</td>\n</tr>\n</table>`,
+  `<table>\n<tr>\n<td width="60%" valign="middle" align="center">\n<img src="https://leetcard.jacoblin.cool/devdatta1429?ext=heatmap" alt="LeetCode Stats" width="100%" height="372">\n</td>\n<td width="40%" valign="middle" align="center">\n${config.projects.slice(0, 2).map((p, i) => pic(`projects-${i + 1}`, '100%', p.url)).join('<br>\n')}\n</td>\n</tr>\n</table>`,
   `<p align="center">${pic('explore', '100%', `https://github.com/${config.username}?tab=repositories`)}</p>`,
   `<p align="center">${pic('work', '100%', config.work[0].url)}</p>`,
   `<p align="center">${pic('tagline', '100%')}</p>`,

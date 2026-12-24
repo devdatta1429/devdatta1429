@@ -16,10 +16,10 @@
 
 <table>
 <tr>
-<td width="50%" valign="top" align="center">
-<img src="https://leetcard.jacoblin.cool/devdatta1429?ext=heatmap" alt="LeetCode Stats" width="100%">
+<td width="60%" valign="middle" align="center">
+<img src="https://leetcard.jacoblin.cool/devdatta1429?ext=heatmap" alt="LeetCode Stats" width="100%" height="372">
 </td>
-<td width="50%" valign="top" align="center">
+<td width="40%" valign="middle" align="center">
 <a href="https://github.com/devdatta1429/Walmart"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/projects-1-dark.svg"><img src="profile/cards/projects-1-light.svg" alt="Walmart: End-to-end retail data engineering pipeline built with Python, dbt, and Neon Postgres. (Go to repo)" width="100%"></picture></a><br>
 <a href="https://github.com/devdatta1429/youtube-data-piepline"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/projects-2-dark.svg"><img src="profile/cards/projects-2-light.svg" alt="youtube-data-piepline: YouTube AWS analysis medallion architecture with Lambda, Glue, and Step Functions. (Go to repo)" width="100%"></picture></a>
 </td>
