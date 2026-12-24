@@ -1,0 +1,178 @@
+{
+  "username": "devdatta1429",
+  "name": "Devdatta Thorat",
+  "role": "Data Engineer | Big Data Analytics | Applied AI",
+  "location": "Mumbai",
+  "profileViews": 100,
+  "photo": {
+    "file": "profile/avatar.jpeg",
+    "crop": {
+      "left": 0,
+      "top": 0,
+      "size": 460
+    },
+    "alt": "Pixel-grid portrait of Devdatta"
+  },
+  "about": [
+    {
+      "message": "feat: building cloud data pipelines with dbt & Neon",
+      "date": "Present"
+    },
+    {
+      "message": "feat: engineered AWS & Azure ETL analytics pipelines",
+      "date": "2026"
+    },
+    {
+      "message": "feat: built AudioDub AI voice cloning studio",
+      "date": "2026"
+    },
+    {
+      "message": "feat: shipped Power BI esports & MamaMetrics ML apps",
+      "date": "2026"
+    },
+    {
+      "message": "feat: developed IoT smart irrigation & Flutter apps",
+      "date": "2025"
+    },
+    {
+      "message": "init: started my engineering journey",
+      "date": "2023"
+    }
+  ],
+  "taglines": [
+    "Always Learning. Always Building ⚡",
+    "Data. Pipelines. Insights. Repeat ⚡"
+  ],
+  "stack": [
+    {
+      "name": "Python",
+      "icon": "python"
+    },
+    {
+      "name": "PostgreSQL",
+      "icon": "postgresql"
+    },
+    {
+      "name": "MySQL",
+      "icon": "mysql"
+    },
+    {
+      "name": "dbt",
+      "icon": "dbt"
+    },
+    {
+      "name": "PySpark",
+      "icon": "apachespark"
+    },
+    {
+      "name": "FastAPI",
+      "icon": "fastapi"
+    },
+    {
+      "name": "Flask",
+      "icon": "flask"
+    },
+    {
+      "name": "Streamlit",
+      "icon": "streamlit"
+    },
+    {
+      "name": "Flutter",
+      "icon": "flutter"
+    },
+    {
+      "name": "Firebase",
+      "icon": "firebase"
+    },
+    {
+      "name": "JavaScript",
+      "icon": "javascript"
+    },
+    {
+      "name": "HTML5",
+      "icon": "html5"
+    },
+    {
+      "name": "CSS3",
+      "icon": "css3"
+    },
+    {
+      "name": "R",
+      "icon": "r"
+    },
+    {
+      "name": "C++",
+      "icon": "cplusplus"
+    },
+    {
+      "name": "Git",
+      "icon": "git"
+    }
+  ],
+  "projectsTitle": "My Favourite Public Repos",
+  "projects": [
+    {
+      "name": "Dubbing_Artist",
+      "url": "https://github.com/devdatta1429/Dubbing_Artist",
+      "description": "Autonomous video localization & zero-shot voice cloning studio with FastAPI & Streamlit.",
+      "language": "Python",
+      "tags": [
+        "ai",
+        "audio",
+        "fastapi"
+      ]
+    },
+    {
+      "name": "Walmart",
+      "url": "https://github.com/devdatta1429/Walmart",
+      "description": "End-to-end retail data engineering pipeline built with Python, dbt, and Neon Postgres.",
+      "language": "Python",
+      "tags": [
+        "data",
+        "dbt",
+        "postgres"
+      ]
+    }
+  ],
+  "workTitle": "Visit my work",
+  "work": [
+    {
+      "name": "MamaMetrics",
+      "badge": "LIVE · AI/ML",
+      "url": "https://mamametrics-ai.vercel.app",
+      "displayUrl": "mamametrics-ai.vercel.app",
+      "description": "Maternal Health Prediction System using Flask & MySQL for risk level, delivery type, NICU, preterm, and jaundice prediction.",
+      "highlights": [
+        "Python",
+        "Flask",
+        "Healthcare AI"
+      ]
+    }
+  ],
+  "links": [
+    {
+      "label": "LinkedIn",
+      "handle": "devdatta29",
+      "url": "https://www.linkedin.com/in/devdatta29/",
+      "icon": "linkedin"
+    },
+    {
+      "label": "Email",
+      "handle": "devdatta1429@gmail.com",
+      "url": "mailto:devdatta1429@gmail.com",
+      "icon": "gmail"
+    },
+    {
+      "label": "Portfolio",
+      "handle": "devdatta1429",
+      "url": "https://github.com/devdatta1429/Portfolio",
+      "icon": "globe"
+    },
+    {
+      "label": "Instagram",
+      "handle": "@devdatta1429",
+      "url": "https://www.instagram.com/devdatta1429/",
+      "icon": "instagram"
+    }
+  ]
+}
