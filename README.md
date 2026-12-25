@@ -21,12 +21,8 @@
 </tr>
 </table>
 
-<p align="center"><img src="https://streak-stats.demolab.com/?user=devdatta1429&theme=dark&background=07120B&border=163320&stroke=163320&ring=84CC16&fire=A3E635&currStreakNum=ECFDF3&sideNums=ECFDF3&currStreakLabel=A3E635&sideLabels=7EB38F&dates=7EB38F" alt="GitHub Streak" width="100%"></p>
-
-<p align="center"><img src="https://github-readme-activity-graph.vercel.app/graph?username=devdatta1429&bg_color=07120B&color=ECFDF3&line=22C55E&point=A3E635&area=true&area_color=14532D&border_color=163320&custom_title=Contributions%20Activity" alt="Contributions Activity" width="100%"></p>
-
-<p align="center"><img src="https://github-readme-stats.vercel.app/api?username=devdatta1429&show_icons=true&bg_color=07120B&border_color=163320&title_color=A3E635&text_color=ECFDF3&icon_color=22C55E" alt="GitHub Stats" width="49%">
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=devdatta1429&layout=compact&bg_color=07120B&border_color=163320&title_color=A3E635&text_color=ECFDF3" alt="Top Languages" width="49%"></p>
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg"><img src="profile/cards/stats-light.svg" alt="GitHub stats: 958 commits, 0 pull requests, 0 issues, 2 stars, 21 repositories" width="49%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/languages-dark.svg"><img src="profile/cards/languages-light.svg" alt="Most used languages" width="49%"></picture></p>
 
 <p align="center"><a href="https://github.com/devdatta1429?tab=repositories"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/explore-dark.svg"><img src="profile/cards/explore-light.svg" alt="Explore other repos" width="100%"></picture></a></p>
 

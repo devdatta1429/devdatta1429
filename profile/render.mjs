@@ -6,7 +6,7 @@ import { fileURLToPath } from 'node:url';
 import { THEMES } from './lib/core.mjs';
 import { loadData } from './lib/data.mjs';
 import { header, stack, linkCard, tagline, explore, work } from './lib/cards-static.mjs';
-import { projectsHalf } from './lib/cards-data.mjs';
+import { stats, languages, projects, projectsHalf } from './lib/cards-data.mjs';
 
 const here = dirname(fileURLToPath(import.meta.url));
 const root = resolve(here, '..');
@@ -20,6 +20,8 @@ const ctx = { config, data };
 const cards = [
   { id: 'header', build: header, alt: `${config.name} - ${config.role}, ${config.location}` },
   { id: 'stack', build: stack, alt: 'Tech stack: ' + config.stack.map((s) => s.name).join(', ') },
+  { id: 'stats', dataDriven: true, build: stats, alt: `GitHub stats: ${data.totals.commits} commits, ${data.totals.pullRequests} pull requests, ${data.totals.issues} issues, ${data.totals.stars} stars, ${data.totals.repos} repositories${data.sample ? ' (sample data)' : ''}` },
+  { id: 'languages', dataDriven: true, build: languages, alt: 'Most used languages' + (data.sample ? ' (sample data)' : '') },
   ...config.projects.slice(0, 2).map((p, i) => ({ id: `projects-${i + 1}`, dataDriven: true, build: (c, th) => projectsHalf(c, th, i), alt: `${p.name}: ${p.description} (Go to repo)` })),
   ...config.links.map((l, i) => ({ id: `link-${i + 1}`, build: (c, t) => linkCard(c, t, i), alt: `${l.label}: ${l.handle}` })),
   { id: 'explore', build: explore, alt: 'Explore other repos' },
@@ -70,9 +72,7 @@ const md = [
   `<p align="center">${config.links.map((l, i) => pic(`link-${i + 1}`, '23%', l.url)).join('\n')}</p>`,
   `<p align="center">${pic('stack', '100%')}</p>`,
   `<table>\n<tr>\n<td width="40%" valign="middle" align="center">\n${config.projects.slice(0, 2).map((p, i) => pic(`projects-${i + 1}`, '100%', p.url)).join('<br>\n')}\n</td>\n<td width="60%" valign="middle" align="center">\n<img src="https://leetcard.jacoblin.cool/devdatta1429?ext=heatmap" alt="LeetCode Stats" width="100%" height="372">\n</td>\n</tr>\n</table>`,
-  `<p align="center"><img src="https://streak-stats.demolab.com/?user=${config.username}&theme=dark&background=07120B&border=163320&stroke=163320&ring=84CC16&fire=A3E635&currStreakNum=ECFDF3&sideNums=ECFDF3&currStreakLabel=A3E635&sideLabels=7EB38F&dates=7EB38F" alt="GitHub Streak" width="100%"></p>`,
-  `<p align="center"><img src="https://github-readme-activity-graph.vercel.app/graph?username=${config.username}&bg_color=07120B&color=ECFDF3&line=22C55E&point=A3E635&area=true&area_color=14532D&border_color=163320&custom_title=Contributions%20Activity" alt="Contributions Activity" width="100%"></p>`,
-  `<p align="center"><img src="https://github-readme-stats.vercel.app/api?username=${config.username}&show_icons=true&bg_color=07120B&border_color=163320&title_color=A3E635&text_color=ECFDF3&icon_color=22C55E" alt="GitHub Stats" width="49%">\n<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=${config.username}&layout=compact&bg_color=07120B&border_color=163320&title_color=A3E635&text_color=ECFDF3" alt="Top Languages" width="49%"></p>`,
+  `<p align="center">${pic('stats', '49%')}\n${pic('languages', '49%')}</p>`,
   `<p align="center">${pic('explore', '100%', `https://github.com/${config.username}?tab=repositories`)}</p>`,
   `<p align="center">${pic('work', '100%', config.work[0].url)}</p>`,
   `<p align="center">${pic('tagline', '100%')}</p>`,
