@@ -3,6 +3,12 @@ name: profile-cards
 on:
   schedule:
     - cron: "17 3 * * *"
+  push:
+    branches:
+      - main
+    paths-ignore:
+      - "profile/cards/**"
+      - "profile/data/**"
   workflow_dispatch:
 
 permissions:
