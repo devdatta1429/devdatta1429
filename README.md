@@ -21,7 +21,7 @@
 </tr>
 </table>
 
-<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg"><img src="profile/cards/stats-light.svg" alt="GitHub stats: 958 commits, 0 pull requests, 0 issues, 2 stars, 21 repositories" width="49%"></picture>
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg"><img src="profile/cards/stats-light.svg" alt="GitHub stats: 931 commits, 6 pull requests, 1 issues, 2 stars, 21 repositories" width="49%"></picture>
 <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/languages-dark.svg"><img src="profile/cards/languages-light.svg" alt="Most used languages" width="49%"></picture></p>
 
 <p align="center"><a href="https://github.com/devdatta1429?tab=repositories"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/explore-dark.svg"><img src="profile/cards/explore-light.svg" alt="Explore other repos" width="100%"></picture></a></p>

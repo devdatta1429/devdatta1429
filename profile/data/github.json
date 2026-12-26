@@ -1,54 +1,119 @@
 {
   "sample": false,
   "login": "devdatta1429",
-  "fetchedAt": "2026-12-25T05:27:24.276Z",
+  "fetchedAt": "2026-12-26T09:51:34.256Z",
   "totals": {
-    "commits": 958,
-    "pullRequests": 0,
-    "issues": 0,
+    "commits": 931,
+    "pullRequests": 6,
+    "issues": 1,
     "stars": 2,
     "repos": 21,
     "followers": 5
   },
   "languages": [
     {
-      "name": "Python",
-      "color": "#3572A5",
-      "size": 42856700
-    },
-    {
       "name": "Jupyter Notebook",
       "color": "#DA5B0B",
-      "size": 6056200
+      "size": 14651248
     },
     {
       "name": "HTML",
       "color": "#e34c26",
-      "size": 710700
+      "size": 684841
     },
     {
-      "name": "CSS",
-      "color": "#663399",
-      "size": 448300
+      "name": "Batchfile",
+      "color": "#C1F12E",
+      "size": 348659
     },
     {
-      "name": "Shell",
-      "color": "#89e051",
-      "size": 205600
+      "name": "Dart",
+      "color": "#00B4AB",
+      "size": 334873
+    },
+    {
+      "name": "Python",
+      "color": "#3572A5",
+      "size": 314356
     },
     {
       "name": "JavaScript",
       "color": "#f1e05a",
-      "size": 171600
+      "size": 191409
+    },
+    {
+      "name": "CSS",
+      "color": "#663399",
+      "size": 141455
+    },
+    {
+      "name": "Shell",
+      "color": "#89e051",
+      "size": 47373
     },
     {
       "name": "C++",
       "color": "#f34b7d",
-      "size": 34100
+      "size": 42180
+    },
+    {
+      "name": "HCL",
+      "color": "#844FBA",
+      "size": 27702
+    },
+    {
+      "name": "R",
+      "color": "#198CE7",
+      "size": 23331
+    },
+    {
+      "name": "CMake",
+      "color": "#DA3434",
+      "size": 19527
+    },
+    {
+      "name": "Java",
+      "color": "#b07219",
+      "size": 8583
+    },
+    {
+      "name": "Swift",
+      "color": "#F05138",
+      "size": 2311
+    },
+    {
+      "name": "C",
+      "color": "#555555",
+      "size": 2118
+    },
+    {
+      "name": "Makefile",
+      "color": "#427819",
+      "size": 1902
+    },
+    {
+      "name": "Dockerfile",
+      "color": "#384d54",
+      "size": 628
+    },
+    {
+      "name": "TypeScript",
+      "color": "#3178c6",
+      "size": 550
+    },
+    {
+      "name": "Kotlin",
+      "color": "#A97BFF",
+      "size": 115
+    },
+    {
+      "name": "Objective-C",
+      "color": "#438eff",
+      "size": 38
     }
   ],
   "calendar": {
-    "total": 958,
+    "total": 927,
     "weeks": [
       [
         {
@@ -1761,8 +1826,8 @@
         },
         {
           "date": "2026-09-19",
-          "count": 1,
-          "level": 1,
+          "count": 0,
+          "level": 0,
           "weekday": 6
         }
       ],
@@ -1775,8 +1840,8 @@
         },
         {
           "date": "2026-09-21",
-          "count": 1,
-          "level": 1,
+          "count": 0,
+          "level": 0,
           "weekday": 1
         },
         {
@@ -1793,8 +1858,8 @@
         },
         {
           "date": "2026-09-24",
-          "count": 1,
-          "level": 1,
+          "count": 0,
+          "level": 0,
           "weekday": 4
         },
         {
@@ -1813,8 +1878,8 @@
       [
         {
           "date": "2026-09-27",
-          "count": 1,
-          "level": 1,
+          "count": 0,
+          "level": 0,
           "weekday": 0
         },
         {
@@ -1849,8 +1914,8 @@
         },
         {
           "date": "2026-10-03",
-          "count": 2,
-          "level": 1,
+          "count": 0,
+          "level": 0,
           "weekday": 6
         }
       ],
@@ -1869,8 +1934,8 @@
         },
         {
           "date": "2026-10-06",
-          "count": 2,
-          "level": 1,
+          "count": 0,
+          "level": 0,
           "weekday": 2
         },
         {
@@ -1901,8 +1966,8 @@
       [
         {
           "date": "2026-10-11",
-          "count": 3,
-          "level": 1,
+          "count": 0,
+          "level": 0,
           "weekday": 0
         },
         {
@@ -1969,7 +2034,7 @@
         },
         {
           "date": "2026-10-22",
-          "count": 4,
+          "count": 2,
           "level": 1,
           "weekday": 4
         },
@@ -1995,8 +2060,8 @@
         },
         {
           "date": "2026-10-26",
-          "count": 1,
-          "level": 1,
+          "count": 0,
+          "level": 0,
           "weekday": 1
         },
         {
@@ -2019,8 +2084,8 @@
         },
         {
           "date": "2026-10-30",
-          "count": 2,
-          "level": 1,
+          "count": 0,
+          "level": 0,
           "weekday": 5
         },
         {
@@ -2051,7 +2116,7 @@
         },
         {
           "date": "2026-11-04",
-          "count": 3,
+          "count": 2,
           "level": 1,
           "weekday": 3
         },
@@ -2101,8 +2166,8 @@
         },
         {
           "date": "2026-11-12",
-          "count": 1,
-          "level": 1,
+          "count": 0,
+          "level": 0,
           "weekday": 4
         },
         {
@@ -2133,8 +2198,8 @@
         },
         {
           "date": "2026-11-17",
-          "count": 2,
-          "level": 1,
+          "count": 0,
+          "level": 0,
           "weekday": 2
         },
         {
@@ -2183,13 +2248,13 @@
         },
         {
           "date": "2026-11-25",
-          "count": 4,
-          "level": 1,
+          "count": 0,
+          "level": 0,
           "weekday": 3
         },
         {
           "date": "2026-11-26",
-          "count": 22,
+          "count": 16,
           "level": 4,
           "weekday": 4
         },
@@ -2233,7 +2298,7 @@
         },
         {
           "date": "2026-12-03",
-          "count": 5,
+          "count": 4,
           "level": 1,
           "weekday": 4
         },
@@ -2253,7 +2318,7 @@
       [
         {
           "date": "2026-12-06",
-          "count": 4,
+          "count": 2,
           "level": 1,
           "weekday": 0
         },
@@ -2297,8 +2362,8 @@
       [
         {
           "date": "2026-12-13",
-          "count": 2,
-          "level": 1,
+          "count": 0,
+          "level": 0,
           "weekday": 0
         },
         {
@@ -2353,8 +2418,8 @@
         },
         {
           "date": "2026-12-22",
-          "count": 1,
-          "level": 1,
+          "count": 0,
+          "level": 0,
           "weekday": 2
         },
         {
@@ -2371,40 +2436,38 @@
         },
         {
           "date": "2026-12-25",
-          "count": 5,
-          "level": 1,
+          "count": 10,
+          "level": 2,
           "weekday": 5
+        },
+        {
+          "date": "2026-12-26",
+          "count": 0,
+          "level": 0,
+          "weekday": 6
         }
       ]
     ]
   },
   "projectLanguages": {
-    "Dubbing_Artist": [
-      {
-        "name": "Python",
-        "size": 85000
-      },
-      {
-        "name": "HTML",
-        "size": 12000
-      },
-      {
-        "name": "CSS",
-        "size": 5000
-      }
-    ],
     "Walmart": [
       {
         "name": "Python",
-        "size": 42000
+        "size": 1930
       },
       {
         "name": "TypeScript",
-        "size": 12000
+        "size": 550
+      }
+    ],
+    "youtube-data-piepline": [
+      {
+        "name": "Python",
+        "size": 75399
       },
       {
-        "name": "SQL",
-        "size": 18000
+        "name": "Shell",
+        "size": 2341
       }
     ]
   }
